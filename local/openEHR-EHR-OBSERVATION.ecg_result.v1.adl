@@ -102,9 +102,10 @@ Nelwan SP, Meij SH, van Dam TB, Kors JA. Correction of ECG variations caused by 
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"F0CDAB35DB0614EC716AE837F7A2B378">
+		["MD5-CAM-1.0.1"] = <"60873cfca29f74a08dd72a304eb1a8db">
 		["build_uid"] = <"b9a39035-9b21-4cd4-952a-c7782a384370">
 		["revision"] = <"1.0.4">
+		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 	>
 
 definition
