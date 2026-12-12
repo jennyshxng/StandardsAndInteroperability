@@ -531,9 +531,10 @@ No s'ha de fer servir per registrar un informe d'operació o procediment complet
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"91AEB451145319A9810AA9703E608596">
+		["MD5-CAM-1.0.1"] = <"3117139ced3589fbd64b7592c0026113">
 		["build_uid"] = <"3c27f0de-6c9d-4ce1-9fab-051969ccc6c6">
 		["revision"] = <"1.5.3">
+		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 	>
 
 definition
