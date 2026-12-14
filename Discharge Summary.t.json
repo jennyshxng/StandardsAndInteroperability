@@ -45,7 +45,10 @@
           },
           "codeString" : "en"
         },
-        "keywords" : [ ],
+        "purpose" : "To provide a standardised electronic discharge summary for patients admitted with acute coronary syndrome who have undergone coronary angiography, with or without PCI. The template communicates the patient's diagnosis, investigations, treatment, medication changes and ongoing care requirements to healthcare providers involved in their continued care.",
+        "keywords" : [ "Discharge summary, NSTEMI, acute coronary syndrome, coronary angiography, PCI, coronary stent, medication reconciliation, cardiac rehabilitation, follow-up, care plan" ],
+        "use" : "Use this template when discharging a patient following an admission for acute coronary syndrome and coronary angiography or PCI.",
+        "misuse" : "Do not use this template as a substitute for the angiography and PCI procedure report, an emergency referral or a standalone cardiac rehabilitation assessment.",
         "originalResourceUri" : { },
         "otherDetails" : { }
       }
